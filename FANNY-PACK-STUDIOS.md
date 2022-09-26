@@ -1,5 +1,5 @@
 COMPAÑÍA MULTIMEDIAL EXPERTA EN EXPERIENCIAS LÚDICAS ??
-[RUNA LEGACY](/RUNALEGACY)
+[RUNA LEGACY](https://github.com/abcdeforme/fanny-pack-studios/wiki/FANNY-PACK-STUDIOS)
 
 
 
