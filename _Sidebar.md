@@ -1,2 +1,2 @@
 * RUNA Y EL LEGADO CHAIKURU
-* * [HISTORIA](/HISTORIA)
+* * [HISTORIA](abcdeforme/fanny-pack-studios/wiki/HISTORIA)
